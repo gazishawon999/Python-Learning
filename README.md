@@ -102,7 +102,8 @@ This project is open-source and available for learning purposes. Feel free to us
 
 ## 👨‍💻 Author
 
-SHAWON GAZI
+SHAWON GAZI  
+CSE Student, Eastern University Bangladesh
 
 - GitHub: [@gazishawon999](https://github.com/gazishawon999)
 
