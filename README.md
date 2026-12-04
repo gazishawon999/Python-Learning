@@ -98,7 +98,7 @@ This is a personal learning repository, but suggestions and feedback are always 
 
 This project is open-source and available for learning purposes. Feel free to use any code here for your own practice.
 
----
+-------------
 
 ## 👨‍💻 Author
 
